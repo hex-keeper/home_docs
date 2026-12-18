@@ -1,0 +1,7 @@
+# home_docs (hex-keeper) local ignores
+*.db
+*.sqlite
+build/
+*.swp
+coverage/
+Thumbs.db
